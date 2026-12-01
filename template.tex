@@ -1,0 +1,139 @@
+\documentclass[mstat,12pt]{unswthesis}
+
+$if(highlighting-macros)$
+$highlighting-macros$
+$endif$
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% 
+% OK...Now we get to some actual input.  The first part sets up
+% the title etc that will appear on the front page
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{Projet réalisé par\\[0.5cm] l'équipe $team$ du groupe de $groupeTD$ \\[3cm]$title$}
+
+\authornameonly{$for(author)$$author$ $endfor$}
+
+\author{\Authornameonly}
+
+\copyrightfalse
+\figurespagefalse
+\tablespagefalse
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%  And now the document begins
+%  The \beforepreface and \afterpreface commands puts the
+%  contents page etc in
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\input{header.tex}
+
+\newcommand{\pandocbounded}[1]{#1}
+
+\renewcommand{\contentsname}{Table des matières}
+
+\renewcommand{\chaptername}{Chapitre}
+
+
+
+
+\begin{document}
+
+\beforepreface
+
+%\afterpage{\blankpage}
+
+% plagiarism
+
+\prefacesection{Déclaration de non plagiat}
+
+
+
+\vskip 2pc \noindent Nous déclarons que ce rapport est le fruit de notre seul travail, à part lorsque cela est indiqué  explicitement. 
+
+\vskip 2pc  \noindent Nous acceptons que la personne évaluant ce rapport puisse, pour les besoins de cette évaluation:
+\begin{itemize}
+\item la reproduire et en fournir une copie à un autre membre de l'université; et/ou,
+\item en communiquer une copie à un service en ligne de détection de plagiat (qui pourra en retenir une copie pour les besoins d'évaluation future).
+\end{itemize}
+
+\vskip 2pc \noindent Nous certifions que nous avons lu et compris les règles ci-dessus.\vspace{24pt}
+
+\vskip 2pc \noindent En signant cette déclaration, nous acceptons ce qui précède.
+\vskip 2pc \noindent
+%$for(author)$
+%Signature: \rule{7cm}{0.25pt} \hfill Date: \rule{4cm}{0.25pt} \\[1cm]
+%$endfor$
+%\vskip 1pc
+Signature : Merveille Goussanou \hfill Date: 26/03/2026\\[1cm]
+Signature : Thomas Isidro \hfill Date: 26/03/2026\\[1cm]
+Signature : Yaye Mankou Marieme \hfill Date: 26/03/2026\\[1cm]
+Signature : Cassandre Pesce  \hfill Date: 26/03/2026\\[1cm]
+
+
+%\textcolor{red}{Mettre à jour la date.}
+
+{\bigskip\bigskip\bigskip\noindent} \today
+%\afterpage{\blankpage}
+
+% Acknowledgements are optional
+
+
+\prefacesection{Remerciements}
+
+
+
+{\bigskip}$for(Acknowledgements)$$Acknowledgements$\\[1cm] $endfor$
+
+{\bigskip\bigskip\bigskip\noindent} \today
+
+%\afterpage{\blankpage}
+
+% Abstract
+
+\prefacesection{Résumé}
+
+$Abstract$
+Dans le contexte des compétitions sportives internationales, les Jeux olympiques et les athlètes qui y participent représentent directement les pays qui les soutiennent. Dès lors, une question se pose naturellement : dans quelle mesure le Produit Intérieur Brut (PIB) d'un pays influence-t-il ses performances olympiques ? En croisant les données historiques sur le gain de médailles depuis l'ère moderne en 1896 avec les relevés du PIB par habitant depuis 1880, il a été possible de quantifier l’impact du développement économique d’une nation sur ses succès aux Jeux. 
+
+À l'issue de diverses analyses menées à l'aide de logiciels tels que SQL, Orange Data Mining et R, nous avons conclu que le PIB ne peut être considéré comme le principal déterminant de la réussite olympique globale. En effet, à richesse équivalente, les pays n'affichent pas un nombre de médailles similaire. Si certains sports imposent un « coût d’accès » élevé, se traduisant par une concentration de victoires chez les nations dont le PIB est supérieur à la moyenne, la réussite sportive demeure un phénomène fondamentalement multifactoriel. Nos résultats mettent en lumière l'influence d'autres variables majeures, telles que le poids démographique global d'un pays ou encore la catégorie saisonnière (été/hiver) de la discipline étudiée. L’influence de ces variables démontre qu’une approche plus globale est aujourd’hui indispensable pour véritablement comprendre et modéliser les performances. 
+
+%\afterpage{\blankpage}
+
+
+\afterpreface
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Now we can start on the first chapter
+% Within chapters we have sections, subsections and so forth
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\afterpage{\blankpage}
+
+
+$body$
+
+
+
+
+
+
+
+\end{document}
+
+
