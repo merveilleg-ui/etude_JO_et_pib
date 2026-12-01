@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+
+# LaTeX build files created at the repository root
+/*.aux
+/*.log
+/*.out
+/*.synctex.gz
+/*.toc
+
+# Generated report intermediates
+/scdon2-UPV-report-template.md
+/scdon2-UPV-report-template.tex
+/scdon2-UPV-report-template_files/
+/RAPPORT.md
+/RAPPORT.tex
+/RAPPORT_files/
