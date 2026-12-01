@@ -1,0 +1,132 @@
+---
+title: "Connexion et requêtes BDD"
+output: html_document
+date: "2024-04-12"
+---
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=FALSE)
+```
+
+Exemple de codes pour vous connecter et requêter une base de données : vous pouvez insérer les bouts de code qui vous intéressent dans votre projet.Rmd, celui sur lequel vous avez commencé à travailler mercredi.
+
+## Se connecter à une base de données
+
+On peut interagir avec une base de données directement depuis RMarkdown.
+
+### MySQL
+C'est ce que vous avez utilisé avec Sandra Bringay
+
+\scriptsize
+
+#### exemple de connection en local (via WAMP ou MAMP) :
+**REMARQUE** : il est conseillé de compiler chunk par chunk (à l'aide du petit bouton play en vert en haut à droite du chunk) pour voir le résultat de l'instruction R qu'il y a dans le chunk au lieu de compiler tout le .Rmd en entier : vous gérez ainsi les potentiels problèmes "localement". Vous pouvez compiler le document en entier lorsque tous vos chunks fonctionnent (pas d'erreurs).
+
+```{r}
+#Ne pas oublier d'installer une première fois les deux packages suivants
+#install.packages("RMySQL")
+#install.packages("DBI")
+library(DBI)
+con <- DBI::dbConnect(
+  drv = RMySQL::MySQL(),    # database driver à utiliser
+  host = "localhost", 
+  port = 3306, 
+  # avec MAMP, si 3306 ne marche pas, essayer 8889 ou essayer le port qui est affiché sur myPHPadmin
+  username = "root", 
+  password = "",  #si ça ne marche pas, essayer de mettre "root"
+  #a priori il faut mettre "root" avec MAMP
+  dbname = "cocktails"    # nom de votre base, n'oubliez pas de rajouter une virgule si vous rajoutez le paramètre unix.sock après
+  #si ça ne marche pas, il faut rajouter le lien vers le fichier
+  #mysql.sock. A priori, vous aurez besoin de faire ça avec MAMP 
+  #mais pas obligatoirement avec WAMP
+  #unix.sock = "/chemin/vers/fichier/mysql.sock"
+  #pour MAMP, essayer : 
+  #unix.sock = "chemin vers MAMP /MAMP/tmp/mysql/mysql.sock"
+  #typiquement, sous MAC, ça sera normalement
+  #unix.sock = "/Applications/MAMP/tmp/mysql/mysql.sock"
+)
+```
+
+\scriptsize
+
+#### exemple de connection via filess.io : <https://filess.io/>
+
+Voici le code envoyé par Sandra Bringray
+
+```{r}
+install.packages("RMySQL")
+install.packages("DBI")
+library(DBI)
+con <- DBI::dbConnect(RMySQL::MySQL(),
+host = "XXXX.filess.io",
+port = XXXX,
+username = "XXXX",
+password = "XXXX",
+dbname = "XXX")
+```
+
+### Exemple pour reqêter la base de donnée
+
+#### Chunk SQL
+Vous pouvez utiliser des "chunks SQL"
+
+\scriptsize
+
+```{sql connection = con }
+#pour le paramètre connection, vous devez indiquer le nom 
+#de votre connexion. Ici, nous l'avions appelée "con"
+
+# Écrire directement vos requêtes dans le chunk comme dans l'exemple ci-dessous
+SELECT * FROM cocktail WHERE type="fruits du verger";
+```
+
+\normalsize
+
+Le chunk vous retournera par défaut les 10 premières lignes du tableau de données récupéré grâce à votre requête
+
+Remarque : il faut une instructions SQL par chunk. Aussi, si vous voulez récupérer le résultat dans un objet R, vous pouvez ajouter l'option `output.var = "nomvariable"`.
+
+Remarque : pour certains, le chunk SQL peut ne pas  marcher pas à cause d'une instruction `If`. Sans cette instruction, ça devrait marcher. Par contre, avant d'exécuter le chunk, il faut que votre object `con` existe (il faut l'avoir créer avant à l'aide du code présenter dans la section précédente).
+
+\scriptsize
+
+```{sql connection=con , max.print = 13, tab.cap = " cocktails composés d’au plus 2 ingrédients",output.var="myCocktail"}
+SELECT nom
+FROM cocktail, compose_de
+WHERE cocktail.id_cocktail = compose_de.id_cocktail
+GROUP BY cocktail.id_cocktail
+HAVING COUNT(compose_de.id_ingredient) <= 2;
+```
+
+\normalsize
+
+Remarquez que par défaut, ça va afficher les 10 premières lignes. Pour afficher plus que cela, vous pouvez taper `max.print = 13`dans les options du chunk pour afficher par exemple les 13 premières lignes. Au maximum, vous pouvez afficher 99999 lignes. Vous pouvez donc écrire `max.print = 99999` pour tout afficher même si ce n'est pas conseillé : cela rendrait votre rapport peu lisible
+
+#### Chunk SQL
+Vous pouvez aussi utiliser un "chunk R" pour requêter et récupérer le résultat de votre requête en utilisant  `dbGetQuery` (qui permet d'envoyer une requête `SELECT`et de récupérer le résultat de la requête)
+
+\scriptsize
+
+```{r}
+dbGetQuery(con,
+           "SELECT * FROM cocktail WHERE type='fruits du verger'")
+```
+
+\normalsize
+
+Remarque : on peut aussi exécuter une procédure qui ne retourne rien (insérer des lignes dans la base par exemple) avec `dbExecute()`
+
+Vous pouver récupérer une requête dans un objet pour l'utiliser ensuite dans `R`. L'objet retourné est un data.frame
+
+\scriptsize
+
+```{r echo=1}
+myresult<-dbGetQuery(con,"SELECT nom
+FROM cocktail, compose_de
+WHERE cocktail.id_cocktail = compose_de.id_cocktail
+GROUP BY cocktail.id_cocktail
+HAVING COUNT(compose_de.id_ingredient) <= 2;")
+head(myresult)#myresult est un data.frame
+
+```
+
+

@@ -1,0 +1,18 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{\numberline {Chapitre 1}Introduction}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Responsabilités et composition de l'équipe}{1}{section.1.2}%
+\contentsline {chapter}{\numberline {Chapitre 2}Base de données}{2}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Provenance des données}{2}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Descriptif des tables}{2}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Modèles MCD et MOD}{4}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Import des données}{5}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Requêtes réalisées}{6}{section.2.5}%
+\contentsline {chapter}{\numberline {Chapitre 3}Matériel et Méthodes}{14}{chapter.3}%
+\contentsline {chapter}{\numberline {Chapitre 4}Analyse Exploratoire des Données}{15}{chapter.4}%
+\contentsline {chapter}{\numberline {Chapitre 5}Inférence statistique et modélisation}{18}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Tests statistiques}{18}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Clustering ORANGE}{20}{section.5.2}%
+\contentsline {chapter}{\numberline {Chapitre 6}Discussion}{25}{chapter.6}%
+\contentsline {chapter}{\numberline {Chapitre 7}Conclusion et perspectives}{26}{chapter.7}%
+\contentsline {chapter}{Annexes}{28}{chapter*.5}%

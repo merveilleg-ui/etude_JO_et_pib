@@ -1,0 +1,1085 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.21)  1 DEC 2026 12:14
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**scdon2-UPV-report-template.tex
+(./scdon2-UPV-report-template.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-03-20>
+(./unswthesis.cls
+Document Class: unswthesis 1999/11/10  v2.42  UNSW thesis class
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2026-06-04 v1.4n Standard LaTeX document class
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@chapter=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+)
+\chaprule=\skip51
+\ATchapskip=\skip52
+\@chapwidth=\skip53
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2026-05-17 v1.3f Standard LaTeX Color (DPC)
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty
+Package: fancyvrb 2026/10/20 4.8 verbatim text (tvz,hv)
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+\c@FV@Env=\count284
+\FV@CodeLineNo=\count285
+\FV@InFile=\read2
+\FV@TabBox=\box53
+\c@FancyVerbLine=\count286
+\FV@StepNumber=\count287
+\FV@OutFile=\write3
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/framed/framed.sty
+Package: framed 2011/10/22 v 0.96: framed or shaded text with page breaks
+\OuterFrameSep=\skip54
+\fb@frw=\dimen151
+\fb@frh=\dimen152
+\FrameRule=\dimen153
+\FrameSep=\dimen154
+) (./header.tex (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks18
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amscls/amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks19
+\thm@bodyfont=\toks20
+\thm@headfont=\toks21
+\thm@notefont=\toks22
+\thm@headpunct=\toks23
+\thm@preskip=\skip55
+\thm@postskip=\skip56
+\thm@headsep=\skip57
+\dth@everypar=\toks24
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/base/latexsym.sty
+Package: latexsym 1998/08/17 v2.2e Standard LaTeX package (lasy symbols)
+\symlasy=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `lasy' in version `bold'
+(Font)                  U/lasy/m/n --> U/lasy/b/n on input line 52.
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2026-08-26 v2.18e AMS math features
+\@mathmargin=\skip58
+For additional information on amsmath, use the `?' option.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2026/06/26 v2.01 AMS text
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks25
+\ex@=\dimen155
+)) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen156
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count288
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count289
+\leftroot@=\count290
+LaTeX Info: Redefining \overline on input line 370.
+LaTeX Info: Redefining \colon on input line 381.
+\classnum@=\count291
+\DOTSCASE@=\count292
+LaTeX Info: Redefining \ldots on input line 467.
+LaTeX Info: Redefining \dots on input line 470.
+LaTeX Info: Redefining \cdots on input line 591.
+\Mathstrutbox@=\box54
+\strutbox@=\box55
+LaTeX Info: Redefining \big on input line 693.
+LaTeX Info: Redefining \Big on input line 694.
+LaTeX Info: Redefining \bigg on input line 695.
+LaTeX Info: Redefining \Bigg on input line 696.
+\big@size=\dimen157
+LaTeX Font Info:    Redeclaring font encoding OML on input line 714.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 715.
+\macc@depth=\count293
+LaTeX Info: Redefining \bmod on input line 876.
+LaTeX Info: Redefining \pmod on input line 881.
+LaTeX Info: Redefining \smash on input line 911.
+LaTeX Info: Redefining \relbar on input line 941.
+LaTeX Info: Redefining \Relbar on input line 942.
+\c@MaxMatrixCols=\count294
+\dotsspace@=\muskip17
+\c@parentequation=\count295
+\dspbrk@lvl=\count296
+\tag@help=\toks26
+\row@=\count297
+\column@=\count298
+\maxfields@=\count299
+\andhelp@=\toks27
+\eqnshift@=\dimen158
+\alignsep@=\dimen159
+\tagshift@=\dimen160
+\tagwidth@=\dimen161
+\totwidth@=\dimen162
+\lineht@=\dimen163
+\@envbody=\toks28
+\multlinegap=\skip59
+\multlinetaggap=\skip60
+\mathdisplay@stack=\toks29
+LaTeX Info: Redefining \[ on input line 2937.
+LaTeX Info: Redefining \] on input line 2938.
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen164
+\Gin@req@width=\dimen165
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/tools/afterpage.sty
+Package: afterpage 2026/10/19 v1.09 After-Page Package (DPC)
+\AP@output=\toks30
+\AP@partial=\box56
+\AP@footins=\box57
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2026-11-03 v7.01t Hypertext links for LaTeX
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2026/11/17 v1.0h TeX engine tests
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO)
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/nameref/nameref.sty
+Package: nameref 2026-11-03 v2.60 Cross-referencing by name of section
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2026-10-27 v3.17 Key value format for package options (HO)
+))
+\c@section@level=\count300
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count301
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen166
+\Hy@linkcounter=\count302
+\Hy@pagecounter=\count303
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2026-11-03 v7.01t Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count304
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2026-11-03 v7.01t Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 4070.
+Package hyperref Info: Hyper figures OFF on input line 4199.
+Package hyperref Info: Link nesting OFF on input line 4204.
+Package hyperref Info: Hyper index ON on input line 4207.
+Package hyperref Info: Plain pages OFF on input line 4214.
+Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4466.
+\c@Hy@tempcnt=\count305
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4805.
+\XeTeXLinkMargin=\dimen167
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count306
+\Field@Width=\dimen168
+\Fld@charsize=\dimen169
+Package hyperref Info: Hyper figures OFF on input line 6091.
+Package hyperref Info: Link nesting OFF on input line 6096.
+Package hyperref Info: Hyper index ON on input line 6099.
+Package hyperref Info: backreferencing OFF on input line 6106.
+Package hyperref Info: Link coloring ON on input line 6109.
+Package hyperref Info: Link coloring with OCG OFF on input line 6116.
+Package hyperref Info: PDF/A mode OFF on input line 6121.
+\Hy@abspage=\count307
+\c@Item=\count308
+\c@Hfootnote=\count309
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2026-11-03 v7.01t Hyperref driver for pdfTeX
+\Fld@listcount=\count310
+\c@bookmark@seq@number=\count311
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip61
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 39.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2026-10-05 v4.28 Multi-page Table package (DPC)
+\LTleft=\skip62
+\LTright=\skip63
+\LTpre=\skip64
+\LTpost=\skip65
+\LTchunksize=\count312
+\LTcapwidth=\dimen170
+\LT@head=\box58
+\LT@firsthead=\box59
+\LT@foot=\box60
+\LT@lastfoot=\box61
+\LT@gbox=\box62
+\LT@cols=\count313
+\LT@rows=\count314
+\c@LT@tables=\count315
+\c@LT@chunks=\count316
+\LT@p@ftn=\toks31
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen171
+\lightrulewidth=\dimen172
+\cmidrulewidth=\dimen173
+\belowrulesep=\dimen174
+\belowbottomsep=\dimen175
+\aboverulesep=\dimen176
+\abovetopsep=\dimen177
+\cmidrulesep=\dimen178
+\cmidrulekern=\dimen179
+\defaultaddspace=\dimen180
+\@cmidla=\count317
+\@cmidlb=\count318
+\@aboverulesep=\dimen181
+\@belowrulesep=\dimen182
+\@thisruleclass=\count319
+\@lastruleclass=\count320
+\@thisrulewidth=\dimen183
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count321
+\float@exts=\toks32
+\float@box=\box63
+\@float@everytoks=\toks33
+\@floatcapt=\box64
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/ragged2e/ragged2e.sty
+Package: ragged2e 2023/06/22 v3.6 ragged2e Package
+\CenteringLeftskip=\skip66
+\RaggedLeftLeftskip=\skip67
+\RaggedRightLeftskip=\skip68
+\CenteringRightskip=\skip69
+\RaggedLeftRightskip=\skip70
+\RaggedRightRightskip=\skip71
+\CenteringParfillskip=\skip72
+\RaggedLeftParfillskip=\skip73
+\RaggedRightParfillskip=\skip74
+\JustifyingParfillskip=\skip75
+\CenteringParindent=\skip76
+\RaggedLeftParindent=\skip77
+\RaggedRightParindent=\skip78
+\JustifyingParindent=\skip79
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count322
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2100.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2102.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2104.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2105.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2106.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2108.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2133.
+\U@D=\dimen184
+\l@unhyphenated=\language3
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read3
+\bbl@dirlevel=\count323
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/locale/fr/babel-french.tex)
+Package babel Info: Importing font and identification data for 'french'
+(babel)             from babel-fr.ini. Reported on input line 4485.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel-french/french.ldf
+Language: french 2026-11-08 v4.1c French support from the babel system
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel-french/french3.ldf
+Language: french 2026-11-08 v3.7g French support from the babel system
+Package babel Info: Hyphen rules for 'french' set to \l@nohyphenation
+(babel)             (\language2). Reported on input line 87.
+
+Package babel Warning: No hyphenation patterns were preloaded for
+(babel)                the language 'French' into the format.
+(babel)                Please, configure your TeX system to add them and
+(babel)                rebuild the format. Now I will use the patterns
+(babel)                preloaded for \language=nohyphenation instead on input line 87.
+
+\FB@stdchar=\count324
+Package babel Info: Making : an active character on input line 285.
+Package babel Info: Making ; an active character on input line 286.
+Package babel Info: Making ! an active character on input line 287.
+Package babel Info: Making ? an active character on input line 288.
+\FBguill@level=\count325
+\FBold@everypar=\toks34
+\FB@Mht=\dimen185
+\mc@charclass=\count326
+\mc@charfam=\count327
+\mc@charslot=\count328
+\std@mcc=\count329
+\dec@mcc=\count330
+\listindentFB=\dimen186
+\descindentFB=\dimen187
+\labelwidthFB=\dimen188
+\labelfullwidthFB=\dimen189
+\FB@pardim=\dimen190
+\parindentFFN=\dimen191
+\FBfnindent=\dimen192
+))) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/carlisle/scalefnt.sty) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/tools/array.sty
+
+LaTeX Warning: You have requested release `2026/06/01' of LaTeX,
+               but only release `2025-11-01' is available.
+
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen193
+\ar@mcellbox=\box65
+\extrarowheight=\dimen194
+\NC@list=\toks35
+\extratabsurround=\skip80
+\backup@length=\skip81
+\ar@cellbox=\box66
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count331
+\calc@Bcount=\count332
+\calc@Adimen=\dimen195
+\calc@Bdimen=\dimen196
+\calc@Askip=\skip82
+\calc@Bskip=\skip83
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count333
+\calc@Cskip=\skip84
+)
+\c@theorem=\count334
+\cslhangindent=\skip85
+\csllabelwidth=\skip86
+) (c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count335
+) (./scdon2-UPV-report-template.aux
+Package babel Info: 'french' activates 'french' shorthands.
+(babel)             Reported on input line 11.
+
+LaTeX Warning: Label `MOD' multiply defined.
+
+)
+\openout1 = `scdon2-UPV-report-template.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 84.
+LaTeX Font Info:    ... okay on input line 84.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 84.
+LaTeX Font Info:    ... okay on input line 84.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 84.
+LaTeX Font Info:    ... okay on input line 84.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 84.
+LaTeX Font Info:    ... okay on input line 84.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 84.
+LaTeX Font Info:    ... okay on input line 84.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 84.
+LaTeX Font Info:    ... okay on input line 84.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 84.
+LaTeX Font Info:    ... okay on input line 84.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 84.
+LaTeX Font Info:    ... okay on input line 84.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 84.
+LaTeX Font Info:    ... okay on input line 84.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+Package hyperref Info: Link coloring ON on input line 84.
+(./scdon2-UPV-report-template.out) (./scdon2-UPV-report-template.out)
+\@outlinefile=\write4
+\openout4 = `scdon2-UPV-report-template.out'.
+
+LaTeX Info: Redefining \degres on input line 84.
+
+Package french3.ldf Warning: Figures' and tables' captions might look like
+(french3.ldf)                `Figure 1:' in French instead of `Figure 1 :'.
+(french3.ldf)                If this happens, to fix this issue
+(french3.ldf)                switch to LuaLaTeX or XeLaTeX or
+(french3.ldf)                try to add \usepackage{caption} or
+(french3.ldf)                ... leave it as it is; reported on input line 84.
+
+Package babel Info: Main language set to 'french'.
+<logo-upvm_4.jpg, id=72, 720.6925pt x 511.9125pt>
+File: logo-upvm_4.jpg Graphic file (type jpg)
+<use logo-upvm_4.jpg>
+Package pdftex.def Info: logo-upvm_4.jpg  used on input line 86.
+(pdftex.def)             Requested size: 142.26378pt x 101.04497pt.
+[1
+
+{c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./logo-upvm_4.jpg>]
+Underfull \hbox (badness 10000) in paragraph at lines 107--114
+
+ []
+
+[1
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 128--130
+
+ []
+
+[2
+
+]
+Overfull \hbox (8.5187pt too wide) in paragraph at lines 142--143
+\T1/cmr/m/n/12 principal déterminant de la réussite olympique globale. En effet, à richesse équivalente,
+ []
+
+[3
+
+] (./scdon2-UPV-report-template.toc
+LaTeX Font Info:    Trying to load font information for U+msa on input line 3.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 3.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 3.
+(c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/base/ulasy.fd
+File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
+))
+\tf@toc=\write5
+\openout5 = `scdon2-UPV-report-template.toc'.
+
+[4
+
+]
+Chapitre 1.
+
+Overfull \hbox (37.69385pt too wide) in paragraph at lines 223--225
+[]\T1/cmr/m/n/12 PESCE Cassandre : Responsable MCD/MOD, Responsable Requetes SQL, Responsable
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.228 \chapter
+              {Base de donnÃ©es}\label{base-de-donnuxe9es} [1
+
+]
+Chapitre 2.
+
+Overfull \hbox (15.262pt too wide) in paragraph at lines 243--249
+[]\T1/cmr/m/n/12 base 2 : [][]$\T1/cmtt/m/n/12 https : / / www . kaggle . com / datasets / andreinovikov / olympic-[]games$[][]
+ []
+
+
+Overfull \hbox (8.91814pt too wide) in paragraph at lines 303--303
+[]|\T1/cmr/m/n/12 nom_pays|  
+ []
+
+
+Overfull \hbox (2.33833pt too wide) in paragraph at lines 319--320
+[]\T1/cmr/m/n/12 Type  
+ []
+
+
+Overfull \hbox (2.33833pt too wide) in paragraph at lines 331--332
+[]\T1/cmr/m/n/12 Type  
+ []
+
+
+Overfull \hbox (7.72037pt too wide) in paragraph at lines 341--341
+[]|\T1/cmr/m/n/12 Entier|  
+ []
+
+
+Overfull \hbox (12.02728pt too wide) in paragraph at lines 343--343
+[]|\T1/cmr/m/n/12 annee_pib|  
+ []
+
+
+Overfull \hbox (7.72037pt too wide) in paragraph at lines 343--343
+[]|\T1/cmr/m/n/12 Entier|  
+ []
+
+
+Overfull \hbox (13.65877pt too wide) in paragraph at lines 345--345
+[]|\T1/cmr/m/n/12 valeur_pib|  
+ []
+
+
+Overfull \hbox (8.82939pt too wide) in paragraph at lines 347--347
+[]|\T1/cmr/m/n/12 #id_pays|  
+ []
+
+
+Overfull \hbox (7.72037pt too wide) in paragraph at lines 347--347
+[]|\T1/cmr/m/n/12 Entier|  
+ []
+
+[2
+
+]
+Overfull \hbox (4.33687pt too wide) in paragraph at lines 390--390
+ []|\T1/cmr/m/n/12 couleur_medaille| 
+ []
+
+
+Overfull \hbox (3.82164pt too wide) in paragraph at lines 416--417
+\T1/cmr/m/n/12 colonne  
+ []
+
+
+Overfull \hbox (3.82164pt too wide) in paragraph at lines 428--429
+\T1/cmr/m/n/12 colonne  
+ []
+
+
+Overfull \hbox (10.73935pt too wide) in paragraph at lines 440--440
+[]|\T1/cmr/m/n/12 id_sport|  
+ []
+
+
+Overfull \hbox (23.13911pt too wide) in paragraph at lines 442--442
+[]|\T1/cmr/m/n/12 nom_sport|  
+ []
+
+[3]
+Overfull \hbox (12.20377pt too wide) in paragraph at lines 455--456
+ \T1/cmr/m/n/12 colonne 
+ []
+
+
+Overfull \hbox (10.66458pt too wide) in paragraph at lines 461--462
+[]\T1/cmr/m/n/12 Caractéristique  
+ []
+
+
+Overfull \hbox (12.20377pt too wide) in paragraph at lines 467--468
+ \T1/cmr/m/n/12 colonne 
+ []
+
+
+Overfull \hbox (10.66458pt too wide) in paragraph at lines 473--474
+[]\T1/cmr/m/n/12 Caractéristique  
+ []
+
+
+Overfull \hbox (18.72993pt too wide) in paragraph at lines 479--479
+ []|\T1/cmr/m/n/12 id_unite| 
+ []
+
+
+Overfull \hbox (40.91689pt too wide) in paragraph at lines 479--481
+\T1/cmr/m/n/12 UNITE_SPORTIVE|  
+ []
+
+
+Overfull \hbox (1.1093pt too wide) in paragraph at lines 481--481
+ []|\T1/cmr/m/n/12 genre| 
+ []
+
+
+Overfull \hbox (1.65935pt too wide) in paragraph at lines 481--481
+ \T1/cmr/m/n/12 caractères| 
+ []
+
+
+Overfull \hbox (19.38258pt too wide) in paragraph at lines 485--485
+ []|\T1/cmr/m/n/12 categorie| 
+ []
+
+
+Overfull \hbox (1.65935pt too wide) in paragraph at lines 485--485
+ \T1/cmr/m/n/12 caractères| 
+ []
+
+<images/MCD.jpeg, id=142, 498.86375pt x 305.14pt>
+File: images/MCD.jpeg Graphic file (type jpg)
+<use images/MCD.jpeg>
+Package pdftex.def Info: images/MCD.jpeg  used on input line 498.
+(pdftex.def)             Requested size: 142.26137pt x 113.8126pt.
+[4 <./images/MCD.jpeg>]
+Overfull \hbox (49.80602pt too wide) in paragraph at lines 518--520
+[]\T1/cmr/m/n/12 MEDAILLE(id_medaille, annee_jo, couleur_medaille ,#id_pays,#id_sport,#id_unite) 
+ []
+
+<images/MOD.png, id=149, 717.43031pt x 514.17094pt>
+File: images/MOD.png Graphic file (type png)
+<use images/MOD.png>
+Package pdftex.def Info: images/MOD.png  used on input line 527.
+(pdftex.def)             Requested size: 227.62286pt x 199.16856pt.
+[5
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.1}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.570 
+       <./images/MOD.png>]
+LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <12> not available
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 574.
+[6] [7]
+Overfull \hbox (3.23326pt too wide) in paragraph at lines 731--732
+ []\T1/cmr/m/n/12 total_medailles
+ []
+
+
+Overfull \hbox (3.96127pt too wide) in paragraph at lines 733--734
+ []\T1/cmr/m/n/12 medailles_or
+ []
+
+
+Overfull \hbox (6.57811pt too wide) in paragraph at lines 735--736
+ []\T1/cmr/m/n/12 medailles_argent
+ []
+
+
+Overfull \hbox (8.20964pt too wide) in paragraph at lines 737--738
+ []\T1/cmr/m/n/12 medailles_bronze
+ []
+
+
+Overfull \hbox (3.23326pt too wide) in paragraph at lines 745--746
+ []\T1/cmr/m/n/12 total_medailles
+ []
+
+
+Overfull \hbox (3.96127pt too wide) in paragraph at lines 747--748
+ []\T1/cmr/m/n/12 medailles_or
+ []
+
+
+Overfull \hbox (6.57811pt too wide) in paragraph at lines 749--750
+ []\T1/cmr/m/n/12 medailles_argent
+ []
+
+
+Overfull \hbox (8.20964pt too wide) in paragraph at lines 751--752
+ []\T1/cmr/m/n/12 medailles_bronze
+ []
+
+
+Overfull \hbox (36.71463pt too wide) in paragraph at lines 781--785
+[]\T1/cmr/m/n/12 Troisième Requête : Objectif : Sélectionner des sports qui nécessitent des investissements
+ []
+
+[8] [9]
+Overfull \hbox (69.93352pt too wide) detected at line 893
+[][]\T1/cmtt/m/n/12 JOIN[] medaille []AS[] m []ON[] p.id_pays []=[] m.id_pays []AND[] m.annee_jo []BETWEEN[] []1910[] []AND[] []1920[] 
+ []
+
+
+Overfull \hbox (88.454pt too wide) detected at line 894
+[][]\T1/cmtt/m/n/12 JOIN[] releve_pib []AS[] r []ON[] p.id_pays []=[] r.id_pays []AND[] r.annee_pib []BETWEEN[] []1910[] []AND[] []1920[] 
+ []
+
+
+Overfull \hbox (1.49857pt too wide) in paragraph at lines 922--923
+ []\T1/cmr/m/n/12 annee_pib
+ []
+
+
+Overfull \hbox (1.49857pt too wide) in paragraph at lines 940--941
+ []\T1/cmr/m/n/12 annee_pib
+ []
+
+[10]
+Overfull \hbox (8.24591pt too wide) in paragraph at lines 1022--1023
+ []\T1/cmr/m/n/12 id_pays
+ []
+
+
+Overfull \hbox (16.46483pt too wide) in paragraph at lines 1024--1025
+[]\T1/cmr/m/n/12 nom_pays  
+ []
+
+
+Overfull \hbox (10.9995pt too wide) in paragraph at lines 1026--1027
+ []\T1/cmr/m/n/12 id_medaille
+ []
+
+
+Overfull \hbox (10.19975pt too wide) in paragraph at lines 1028--1029
+ []\T1/cmr/m/n/12 annee_jo
+ []
+
+
+Overfull \hbox (17.40146pt too wide) in paragraph at lines 1030--1031
+[]\T1/cmr/m/n/12 couleur_medaille  
+ []
+
+
+Overfull \hbox (8.24591pt too wide) in paragraph at lines 1032--1033
+ []\T1/cmr/m/n/12 id_pays
+ []
+
+
+Overfull \hbox (7.65446pt too wide) in paragraph at lines 1034--1035
+ []\T1/cmr/m/n/12 id_sport
+ []
+
+
+Overfull \hbox (7.26292pt too wide) in paragraph at lines 1036--1037
+ []\T1/cmr/m/n/12 id_unite
+ []
+
+
+Overfull \hbox (8.24591pt too wide) in paragraph at lines 1042--1043
+ []\T1/cmr/m/n/12 id_pays
+ []
+
+
+Overfull \hbox (16.46483pt too wide) in paragraph at lines 1044--1045
+[]\T1/cmr/m/n/12 nom_pays  
+ []
+
+
+Overfull \hbox (10.9995pt too wide) in paragraph at lines 1046--1047
+ []\T1/cmr/m/n/12 id_medaille
+ []
+
+
+Overfull \hbox (10.19975pt too wide) in paragraph at lines 1048--1049
+ []\T1/cmr/m/n/12 annee_jo
+ []
+
+
+Overfull \hbox (17.40146pt too wide) in paragraph at lines 1050--1051
+[]\T1/cmr/m/n/12 couleur_medaille  
+ []
+
+
+Overfull \hbox (8.24591pt too wide) in paragraph at lines 1052--1053
+ []\T1/cmr/m/n/12 id_pays
+ []
+
+
+Overfull \hbox (7.65446pt too wide) in paragraph at lines 1054--1055
+ []\T1/cmr/m/n/12 id_sport
+ []
+
+
+Overfull \hbox (7.26292pt too wide) in paragraph at lines 1056--1057
+ []\T1/cmr/m/n/12 id_unite
+ []
+
+[11]
+Overfull \hbox (45.23955pt too wide) detected at line 1111
+[][]\T1/cmtt/m/n/12 SELECT[] p.nom_pays, m.annee_jo, m.couleur_medaille, r.annee_pib, r.valeur_pib 
+ []
+
+[12] [13]
+Chapitre 3.
+
+Overfull \hbox (10.24371pt too wide) in paragraph at lines 1231--1259
+\T1/cmr/m/n/12 pour effectuer des analyses statistiques, produire des graphiques, établir une connexion
+ []
+
+[14
+
+]
+Chapitre 4.
+<scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-16-1.pdf, id=323, 433.62pt x 216.81pt>
+File: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-16-1.pdf Graphic file (type pdf)
+<use scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-16-1.pdf>
+Package pdftex.def Info: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-16-1.pdf  used on input line 1271.
+(pdftex.def)             Requested size: 433.61894pt x 216.80946pt.
+
+Overfull \hbox (27.29788pt too wide) in paragraph at lines 1271--1276
+[][]
+ []
+
+<scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-17-1.pdf, id=324, 433.62pt x 216.81pt>
+File: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-17-1.pdf Graphic file (type pdf)
+<use scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-17-1.pdf>
+Package pdftex.def Info: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-17-1.pdf  used on input line 1277.
+(pdftex.def)             Requested size: 433.61894pt x 216.80946pt.
+
+Overfull \hbox (27.29788pt too wide) in paragraph at lines 1277--1282
+[][]
+ []
+
+[15
+
+ <./scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-16-1.pdf>]
+<scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-18-1.pdf, id=338, 433.62pt x 216.81pt>
+File: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-18-1.pdf Graphic file (type pdf)
+<use scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-18-1.pdf>
+Package pdftex.def Info: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-18-1.pdf  used on input line 1283.
+(pdftex.def)             Requested size: 433.61894pt x 216.80946pt.
+
+Overfull \hbox (27.29788pt too wide) in paragraph at lines 1283--1284
+[][] 
+ []
+
+<scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-19-1.pdf, id=339, 433.62pt x 216.81pt>
+File: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-19-1.pdf Graphic file (type pdf)
+<use scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-19-1.pdf>
+Package pdftex.def Info: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-19-1.pdf  used on input line 1285.
+(pdftex.def)             Requested size: 433.61894pt x 216.80946pt.
+
+Overfull \hbox (27.29788pt too wide) in paragraph at lines 1285--1286
+[][] 
+ []
+
+[16 <./scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-17-1.pdf> <./scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-18-1.pdf>]
+<scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-20-1.pdf, id=359, 433.62pt x 216.81pt>
+File: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-20-1.pdf Graphic file (type pdf)
+<use scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-20-1.pdf>
+Package pdftex.def Info: scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-20-1.pdf  used on input line 1287.
+(pdftex.def)             Requested size: 433.61894pt x 216.80946pt.
+
+Overfull \hbox (27.29788pt too wide) in paragraph at lines 1287--1288
+[][] 
+ []
+
+[17 <./scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-19-1.pdf> <./scdon2-UPV-report-template_files/figure-latex/unnamed-chunk-20-1.pdf>]
+Chapitre 5.
+
+Overfull \hbox (135.74599pt too wide) in paragraph at lines 1323--1326
+\T1/cmr/m/n/12 réalisée à l'aide des fonctions : =PENTE(D2 :D1611 ; C2 :C1611) =ORDONNEE.ORIGINE(D2 :D1611 ;
+ []
+
+
+Overfull \hbox (7.6349pt too wide) in paragraph at lines 1328--1330
+[]\T1/cmr/m/n/12 Ces formules permettent d'obtenir respectivement la pente et l'ordonnée à l'origine
+ []
+
+
+Overfull \hbox (14.07321pt too wide) in paragraph at lines 1342--1344
+[]\T1/cmr/m/n/12 Calcul de la corrélation : cor(PIB.medailles$\OML/cmm/m/it/12 valeur[]ib; PIB:medailles$\T1/cmr/m/n/12 nb_medailles)
+ []
+
+<images/corrÃ©lation.png, id=376, 513.92pt x 34.1275pt>
+File: images/corrÃ©lation.png Graphic file (type png)
+<use images/corrÃ©lation.png>
+Package pdftex.def Info: images/corrÃ©lation.png  used on input line 1349.
+(pdftex.def)             Requested size: 284.53105pt x 28.45285pt.
+[18
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.1}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1361 s
+        ummary(modele) \bigskip <./images/corrÃ©lation.png>]
+<images/regression lineaire.png, id=388, 670.75594pt x 402.75468pt>
+File: images/regression lineaire.png Graphic file (type png)
+<use images/regression lineaire.png>
+Package pdftex.def Info: images/regression lineaire.png  used on input line 1365.
+(pdftex.def)             Requested size: 341.42596pt x 170.71677pt.
+<images/nuage de points.png, id=389, 682.04813pt x 295.1025pt>
+File: images/nuage de points.png Graphic file (type png)
+<use images/nuage de points.png>
+Package pdftex.def Info: images/nuage de points.png  used on input line 1388.
+(pdftex.def)             Requested size: 341.43951pt x 199.17207pt.
+[19 <./images/regression lineaire.png> <./images/nuage de points.png>]
+<images/k2ClusteringMedailles.png, id=397, 1618.045pt x 966.61125pt>
+File: images/k2ClusteringMedailles.png Graphic file (type png)
+<use images/k2ClusteringMedailles.png>
+Package pdftex.def Info: images/k2ClusteringMedailles.png  used on input line 1431.
+(pdftex.def)             Requested size: 426.78004pt x 284.52838pt.
+
+Overfull \hbox (2.83417pt too wide) in paragraph at lines 1431--1432
+ [][] 
+ []
+
+[20]
+Overfull \hbox (39.61255pt too wide) in paragraph at lines 1435--1463
+\T1/cmr/m/n/12 indique une très forte diversité économique des vainqueurs. Nécessitant peu d'infrastructures
+ []
+
+
+Overfull \hbox (8.11035pt too wide) in paragraph at lines 1435--1463
+\T1/cmr/m/n/12 un niveau compétitif. Le Cluster C1 (Bas-Gauche) : Situé sous la moyenne économique
+ []
+
+<images/k4ClusteringMedailles.png, id=405, 1618.045pt x 966.61125pt>
+File: images/k4ClusteringMedailles.png Graphic file (type png)
+<use images/k4ClusteringMedailles.png>
+Package pdftex.def Info: images/k4ClusteringMedailles.png  used on input line 1466.
+(pdftex.def)             Requested size: 426.78004pt x 284.52838pt.
+
+Overfull \hbox (2.83417pt too wide) in paragraph at lines 1466--1467
+ [][] 
+ []
+
+[21
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.2}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1468 \end{figure}
+                    <./images/k2ClusteringMedailles.png>]
+Overfull \hbox (15.07472pt too wide) in paragraph at lines 1486--1499
+[]\T1/cmr/m/n/12 Ces résultats nous donnent de nouvelles pistes pour répondre à notre problématique.
+ []
+
+
+Overfull \hbox (5.05064pt too wide) in paragraph at lines 1486--1499
+\T1/cmr/m/n/12 (comme l'histoire de la nation ou les politiques d'État spécifiques au sport) pourraient
+ []
+
+[22
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.3}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1499 
+        <./images/k4ClusteringMedailles.png>]
+<images/k3ClusteringSport.png, id=418, 1350.04375pt x 966.61125pt>
+File: images/k3ClusteringSport.png Graphic file (type png)
+<use images/k3ClusteringSport.png>
+Package pdftex.def Info: images/k3ClusteringSport.png  used on input line 1502.
+(pdftex.def)             Requested size: 426.79044pt x 284.52838pt.
+
+Overfull \hbox (2.84456pt too wide) in paragraph at lines 1502--1503
+ [][] 
+ []
+
+
+Overfull \hbox (39.61255pt too wide) in paragraph at lines 1506--1534
+\T1/cmr/m/n/12 indique une très forte diversité économique des vainqueurs. Nécessitant peu d'infrastructures
+ []
+
+
+Overfull \hbox (8.11035pt too wide) in paragraph at lines 1506--1534
+\T1/cmr/m/n/12 un niveau compétitif. Le Cluster C1 (Bas-Gauche) : Situé sous la moyenne économique
+ []
+
+[23
+pdfTeX warning (ext4): destination with the same identifier (name{figure.5.4}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1534 
+        <./images/k3ClusteringSport.png>] [24]
+Chapitre 6.
+[25
+
+]
+Chapitre 7.
+
+Overfull \hbox (3.3591pt too wide) in paragraph at lines 1571--1576
+[]\T1/cmr/m/n/12 Recommandation au commanditaire : Au vu de ces résultats, nous recommandons
+ []
+
+
+Overfull \hbox (8.15282pt too wide) in paragraph at lines 1571--1576
+\T1/cmr/m/n/12 de ne pas baser les stratégies d'investissement ou les modèles prédictifs de performance
+ []
+
+
+Overfull \hbox (3.06357pt too wide) in paragraph at lines 1571--1576
+\T1/cmr/m/n/12 d'autres indicateurs, est indispensable pour modéliser le succès olympique de manière
+ []
+
+
+Overfull \hbox (25.83878pt too wide) in paragraph at lines 1577--1580
+[]\T1/cmr/m/n/12 Afin de pallier les limites de notre modèle actuel et d'approfondir notre problématique,
+ []
+
+
+Overfull \hbox (0.6459pt too wide) in paragraph at lines 1600--1616
+\T1/cmr/m/n/12 méthodologiques. Premièrement la granularité temporelle (Jointure JO / Décennie) :
+ []
+
+
+Overfull \hbox (7.75696pt too wide) in paragraph at lines 1600--1616
+\T1/cmr/m/n/12 L'alignement de cycles quadriennaux (Jeux Olympiques) avec des relevés économiques
+ []
+
+[26
+
+] [27]
+Overfull \hbox (4.03706pt too wide) in paragraph at lines 1654--1659
+\T1/cmr/m/n/12 tandis que d'autres présentent des valeurs beaucoup plus faibles comme l'Afghanistan
+ []
+
+
+Overfull \hbox (8.58296pt too wide) in paragraph at lines 1660--1663
+[]\T1/cmr/m/n/12 Deuxième Objectif : Observer le pays ayant remporté le plus de médailles féminines
+ []
+
+[28
+
+] [29] (./scdon2-UPV-report-template.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-03-20>
+ ***********
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `scdon2-UPV-report-template.out' has not changed.
+(rerunfilecheck)             Checksum: C4F21107ADBB9D74A6A46B5B326B5DBA;2690.
+ ) 
+Here is how much of TeX's memory you used:
+ 13493 strings out of 469339
+ 222300 string characters out of 5464315
+ 655818 words of memory out of 5000000
+ 41924 multiletter control sequences out of 15000+600000
+ 640580 words of font info for 74 fonts, out of 8000000 for 9000
+ 16 hyphenation exceptions out of 8191
+ 80i,7n,82p,994b,594s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/tcrm1200.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/tctt1200.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecit1200.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/eccc1200.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1200.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1200.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1440.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/eccc1728.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm0800.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/eccc1095.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1200.600pk> <c:/Users/merve/AppData/Roaming/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1728.600pk><c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/Users/merve/AppData/Roaming/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+Output written on scdon2-UPV-report-template.pdf (34 pages, 1938594 bytes).
+PDF statistics:
+ 948 PDF objects out of 1000 (max. 8388607)
+ 478 compressed objects within 5 object streams
+ 195 named destinations out of 1000 (max. 500000)
+ 207 words of extra memory for PDF output out of 10000 (max. 10000000)
+
