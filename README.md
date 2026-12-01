@@ -32,7 +32,7 @@ Ces résultats sont ceux présentés dans le rapport et doivent être interprét
 en tenant compte des limites des données : périodes économiques décennales,
 éditions olympiques espacées de quatre ans et lacunes historiques.
 
-## Ma contribution
+## Contribution
 
 Dans ce travail d'équipe, mes contributions principales ont été la rédaction
 du rapport sous R Markdown, les requêtes sous R et l'analyse exploratoire des
